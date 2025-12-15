@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6268f1;
+  --color-gradient-start: #0ea5e9;
+  --color-gradient-end: #6366f1;
+  --color-preview-bg: white;
+}
+
+/* Dark theme */
+.dark {
+  --color-primary: #111827;
+  --color-gradient-start: #111827;
+  --color-gradient-end: #111827;
+  --color-preview-bg: #1118273a;
+}
+
+/* Premium theme */
+.premium {
+  --color-primary: #8d5df7;
+  --color-gradient-start: #e879f9;
+  --color-gradient-end: #8b5cf6;
+  --color-preview-bg: #8b5cf63a;
+}
+
+/* Dim theme */
+.dim {
+  --color-primary: #fa7618;
+  --color-gradient-start: #fcd34d;
+  --color-gradient-end: #f97316;
+  --color-preview-bg: #fcd34d2a;
+}
